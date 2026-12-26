@@ -1,7 +1,7 @@
 {
- "versionCode": 20,
- "versionName": "1.0.20",
+ "versionCode": 21,
+ "versionName": "1.0.21",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "de0a3285aadb364372257610c72aa543b8d56127a6b6ab2a6254bc60f78d3848",
- "notes": "Upload a screenshot of your Watch List in Bids, Upload. It updates your bids and says what to do with each one."
+ "sha256": "e198fbd446abdec044118a277a241517e6cdd9b52782185b6ad8273ce29b8c9c",
+ "notes": "Reads the final price when a lot has finished."
 }
