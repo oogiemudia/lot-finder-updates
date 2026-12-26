@@ -1,7 +1,7 @@
 {
- "versionCode": 21,
- "versionName": "1.0.21",
+ "versionCode": 24,
+ "versionName": "1.0.24",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "e198fbd446abdec044118a277a241517e6cdd9b52782185b6ad8273ce29b8c9c",
- "notes": "Reads the final price when a lot has finished."
+ "sha256": "f36b782db25ea4b0c52f22b89790f657e54e70c63a14ef181bcc9a294c79648e",
+ "notes": "Every limit now counts the whole price to your door. Closing times and invoice deadlines are read properly, and the app keeps daily safety copies."
 }
