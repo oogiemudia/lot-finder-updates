@@ -1,7 +1,7 @@
 {
- "versionCode": 11,
- "versionName": "1.0.11",
+ "versionCode": 12,
+ "versionName": "1.0.12",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "51502d9136a3a1e2c7b84ae017d2ecdffd99685c1f54bbd7a26a5f6456e87a30",
- "notes": "Lots grouped by location with a map. Cooking oil and food are favourites, with alerts and a date check."
+ "sha256": "f8cf2d218e3b1c27c0c5cb25a888d3d98e9e1f21670be1ea0a680e0f39563099",
+ "notes": "Phone, tablet and laptop alerts. Every lot now says Bid up to, Check first or Leave it, and why."
 }
