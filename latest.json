@@ -1,7 +1,7 @@
 {
- "versionCode": 7,
- "versionName": "1.0.7",
+ "versionCode": 9,
+ "versionName": "1.0.9",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "328734d5c553ebb557d0396b27b50f110476f307b1db944b49af4e503dedeb88",
- "notes": "Short linked sections in every tab, stock testing, sales, learning, plan and tax"
+ "sha256": "2f2515f29ac5229f404cd93a426ddaba6d881e7e827f186d1cf70fbe71c1f895",
+ "notes": "New Guide in Lots: what to look for, check first and avoid. Each lot now has a demand check."
 }
