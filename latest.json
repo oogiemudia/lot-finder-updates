@@ -1,7 +1,7 @@
 {
- "versionCode": 9,
- "versionName": "1.0.9",
+ "versionCode": 11,
+ "versionName": "1.0.11",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "2f2515f29ac5229f404cd93a426ddaba6d881e7e827f186d1cf70fbe71c1f895",
- "notes": "New Guide in Lots: what to look for, check first and avoid. Each lot now has a demand check."
+ "sha256": "51502d9136a3a1e2c7b84ae017d2ecdffd99685c1f54bbd7a26a5f6456e87a30",
+ "notes": "Lots grouped by location with a map. Cooking oil and food are favourites, with alerts and a date check."
 }
