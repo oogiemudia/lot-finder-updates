@@ -1,7 +1,7 @@
 {
- "versionCode": 29,
- "versionName": "1.0.29",
+ "versionCode": 32,
+ "versionName": "1.0.32",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "368f5e3dd348f963e1adb1167382dd74c196f5a278e0a86c5c220e5f282e4a42",
- "notes": "Lots that ended at \u00a31 are no longer counted as sales, because the site shows \u00a31 when nobody bid."
+ "sha256": "3ca31cc3861a80ac788f342fe72ffad51e66d96dc41eff52fdd8aeca28528bd4",
+ "notes": "Electronics are only flagged when CeX's cash price backs them. New: practice bids in Money, and your chance of winning on each lot. Clearer finished lots, faster, and tidier with large text."
 }
