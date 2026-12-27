@@ -1,7 +1,7 @@
 {
- "versionCode": 28,
- "versionName": "1.0.28",
+ "versionCode": 29,
+ "versionName": "1.0.29",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "2bf0d94f582a1e4b0fa05fa69f187a7a0940c2d309b5ca825da7fa71ae29e986",
- "notes": "Sold screenshots are now learned by themselves, with no button to press. Your limits use what mixed pallets really sell for, and lots with the same number in two sales stay apart."
+ "sha256": "368f5e3dd348f963e1adb1167382dd74c196f5a278e0a86c5c220e5f282e4a42",
+ "notes": "Lots that ended at \u00a31 are no longer counted as sales, because the site shows \u00a31 when nobody bid."
 }
