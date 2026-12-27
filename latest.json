@@ -1,7 +1,7 @@
 {
- "versionCode": 26,
- "versionName": "1.0.26",
+ "versionCode": 28,
+ "versionName": "1.0.28",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "44bec0cf51e53e50dd1b7ab58d9313f7bde94cc6a22c962ee0f1e4bd96b66531",
- "notes": "Lots, Sold now hunts for gold mines: it finds sold lots that should have doubled the buyer's money, learns which types go cheap, and flags them in new sales. It links straight to past sold lists."
+ "sha256": "2bf0d94f582a1e4b0fa05fa69f187a7a0940c2d309b5ca825da7fa71ae29e986",
+ "notes": "Sold screenshots are now learned by themselves, with no button to press. Your limits use what mixed pallets really sell for, and lots with the same number in two sales stay apart."
 }
