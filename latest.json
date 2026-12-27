@@ -1,7 +1,7 @@
 {
- "versionCode": 24,
- "versionName": "1.0.24",
+ "versionCode": 25,
+ "versionName": "1.0.25",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "f36b782db25ea4b0c52f22b89790f657e54e70c63a14ef181bcc9a294c79648e",
- "notes": "Every limit now counts the whole price to your door. Closing times and invoice deadlines are read properly, and the app keeps daily safety copies."
+ "sha256": "5b37a726991627c1894a969da9d8338f4dd226dc6cfff243f0d955703afb1daa",
+ "notes": "Every lot now shows a max bid and the price to leave it above. The scan reads ten more sections. Lots, Sold teaches the app what pallets really sell for. New switch: I'm only watching."
 }
