@@ -1,7 +1,7 @@
 {
- "versionCode": 32,
- "versionName": "1.0.32",
+ "versionCode": 33,
+ "versionName": "1.0.33",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "3ca31cc3861a80ac788f342fe72ffad51e66d96dc41eff52fdd8aeca28528bd4",
- "notes": "Electronics are only flagged when CeX's cash price backs them. New: practice bids in Money, and your chance of winning on each lot. Clearer finished lots, faster, and tidier with large text."
+ "sha256": "7c9fb9e241a5688d1dbe7b74220e106dc520921379b9d1a351e299cf6150f917",
+ "notes": "Shorter alerts when many lots close together. Counts every van when you lead more pallets than one holds. A loaded copy no longer changes your settings."
 }
