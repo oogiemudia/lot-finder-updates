@@ -1,7 +1,7 @@
 {
- "versionCode": 42,
- "versionName": "1.0.42",
+ "versionCode": 46,
+ "versionName": "1.0.46",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "89864901d6e419cf62a88ef01b34f468e5162713110f42395b5c6928da8511a5",
- "notes": "Each page of your Watch List now shows its own time and how many you lead, and an old page is flagged. The top line, the badge and Home count the same jobs. New: Check prices in Bids, Live."
+ "sha256": "be3c026cc0a0f74961e2f1a21cba62efea1b4eff70721e907f52a8fa8dd658bf",
+ "notes": "New Invoices tab. Upload what you bought and what you sold, as a screenshot, photo or PDF. The app reads it, you check it, and Profit shows what you have really spent, what is left and what you have made. Profit moved here from Money."
 }
