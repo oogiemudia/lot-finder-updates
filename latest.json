@@ -1,7 +1,7 @@
 {
- "versionCode": 35,
- "versionName": "1.0.35",
+ "versionCode": 38,
+ "versionName": "1.0.38",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "f8d851653489331b1e664cdb1844460b5ced97ab462e0e19ddebb05f55c4e40a",
- "notes": "Ask Claude needs no key now. Tap the speech button, pick a question, and the Claude app opens with it and today's bids filled in. Press send there. It uses your normal Claude plan."
+ "sha256": "6884e5e00f30ce569b4cac261ba38dcfbfa523a9365961f3df687412072c8af0",
+ "notes": "The app now shows the same count as your Watch List. It checks who leads three ways: the label and button colour, the number of lots on your list, and the price you last led at. Every lot you aren't leading says Raise, Wait or Leave it, with a price. After updating, upload every page of your Watch List once."
 }
