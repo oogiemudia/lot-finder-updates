@@ -1,7 +1,7 @@
 {
- "versionCode": 34,
- "versionName": "1.0.34",
+ "versionCode": 35,
+ "versionName": "1.0.35",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "c705bb299cbec0abb64900bcd5f854dc18ff0e99afee42a2a25bf64cd7e12ec6",
- "notes": "Your bids are now sorted into Leading, Not sure, Not leading and Leave it, with a Clear button for the ones you have lost. When a bid is passed, the app shows the money that came back. A max of \u00a30 now says why no bid is safe. New: Ask Claude, from the speech button at the top. On the day a lot closes, its price is checked every hour."
+ "sha256": "f8d851653489331b1e664cdb1844460b5ced97ab462e0e19ddebb05f55c4e40a",
+ "notes": "Ask Claude needs no key now. Tap the speech button, pick a question, and the Claude app opens with it and today's bids filled in. Press send there. It uses your normal Claude plan."
 }
