@@ -1,7 +1,7 @@
 {
- "versionCode": 41,
- "versionName": "1.0.41",
+ "versionCode": 42,
+ "versionName": "1.0.42",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "b80b11947190e46344ac55bdca4ec485e0c2ebb040c5c2d704904f858c01c2cf",
- "notes": "Upload and Live now always show the same count. You can add your Watch List pages one at a time and they join up. Fixed: money back only counts bids you led, each pallet you fetch by car counts as its own trip, and mixed totes are no longer overvalued. Please upload every page of your Watch List once."
+ "sha256": "89864901d6e419cf62a88ef01b34f468e5162713110f42395b5c6928da8511a5",
+ "notes": "Each page of your Watch List now shows its own time and how many you lead, and an old page is flagged. The top line, the badge and Home count the same jobs. New: Check prices in Bids, Live."
 }
