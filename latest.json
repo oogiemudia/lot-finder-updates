@@ -1,7 +1,7 @@
 {
- "versionCode": 33,
- "versionName": "1.0.33",
+ "versionCode": 34,
+ "versionName": "1.0.34",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "7c9fb9e241a5688d1dbe7b74220e106dc520921379b9d1a351e299cf6150f917",
- "notes": "Shorter alerts when many lots close together. Counts every van when you lead more pallets than one holds. A loaded copy no longer changes your settings."
+ "sha256": "c705bb299cbec0abb64900bcd5f854dc18ff0e99afee42a2a25bf64cd7e12ec6",
+ "notes": "Your bids are now sorted into Leading, Not sure, Not leading and Leave it, with a Clear button for the ones you have lost. When a bid is passed, the app shows the money that came back. A max of \u00a30 now says why no bid is safe. New: Ask Claude, from the speech button at the top. On the day a lot closes, its price is checked every hour."
 }
