@@ -1,7 +1,7 @@
 {
- "versionCode": 47,
- "versionName": "1.0.47",
+ "versionCode": 50,
+ "versionName": "1.0.50",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "c18250efea837ed50e443b1f0a47a4b51ea7cae3d9ad14a79516e2b2d4425ac1",
- "notes": "Invoices has a new Upload screenshot button, on Bought and on Sold. It opens your gallery. Choose a PDF opens your files."
+ "sha256": "03d43483260b6a4e9ebb0cb9c29873a90402112b19afacaec27ca4fcbba0c1aa",
+ "notes": "Invoices now go on the right lot, matched by name, day and place as well as number, and old mix-ups are put right by themselves. New: mark a lot For home. It comes off your money, and is not counted as stock or as a loss."
 }
