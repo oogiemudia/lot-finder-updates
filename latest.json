@@ -1,7 +1,7 @@
 {
- "versionCode": 52,
- "versionName": "1.0.52",
+ "versionCode": 53,
+ "versionName": "1.0.53",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "1e7e329c9494dc31f99462f7747ff56425da2fa4ba4bfa05c9ff9805d5854882",
- "notes": "New Auctions tab with a place for every auction house. Simon Charles keeps everything it had. Walton, Darwen, Gateway, Burnley, John Pye and others each have their own fees and lots. New Sell tab: where to list something, what you keep, and what your sales teach you."
+ "sha256": "dead4dde205e1b3143b1cc5336ea850063c6e8e9879dc48dc39a8a6244a6a307",
+ "notes": "Choose which auctions have a tab, and what you buy. William George is new, and John Pye counts parcel postage. Shoes, clothes, bags and furniture now show up under To look up. Art, jewellery, cars and machinery are left out."
 }
