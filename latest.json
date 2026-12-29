@@ -1,7 +1,7 @@
 {
- "versionCode": 55,
- "versionName": "1.0.55",
+ "versionCode": 57,
+ "versionName": "1.0.57",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "c1473c912f14ff0a20a2038954d89cab40b1f16fcdd091c17d45e876969be3d6",
- "notes": "Choose which auctions have a tab, and what you buy. William George is new, and John Pye counts parcel postage. Shoes, clothes, bags and furniture now show up under To look up, with a warning that Simon Charles bans naming the brand when you resell."
+ "sha256": "62ef93b7794ccc8ca25f59adba6dec85d878047bdda73e9ad0e32edd1fb3d76b",
+ "notes": "One drive now counts as one trip. Lots you bring home on the same day share its cost, and you type the whole cost once under Stock, For home. Your 29 December collection is put right by itself."
 }
