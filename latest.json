@@ -1,7 +1,7 @@
 {
- "versionCode": 46,
- "versionName": "1.0.46",
+ "versionCode": 47,
+ "versionName": "1.0.47",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "be3c026cc0a0f74961e2f1a21cba62efea1b4eff70721e907f52a8fa8dd658bf",
- "notes": "New Invoices tab. Upload what you bought and what you sold, as a screenshot, photo or PDF. The app reads it, you check it, and Profit shows what you have really spent, what is left and what you have made. Profit moved here from Money."
+ "sha256": "c18250efea837ed50e443b1f0a47a4b51ea7cae3d9ad14a79516e2b2d4425ac1",
+ "notes": "Invoices has a new Upload screenshot button, on Bought and on Sold. It opens your gallery. Choose a PDF opens your files."
 }
