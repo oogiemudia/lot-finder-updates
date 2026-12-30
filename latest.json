@@ -1,7 +1,7 @@
 {
- "versionCode": 61,
- "versionName": "1.0.61",
+ "versionCode": 62,
+ "versionName": "1.0.62",
  "apk": "https://raw.githubusercontent.com/oogiemudia/lot-finder-updates/main/LotFinder.apk",
- "sha256": "05635a8558ea756e78bd9c80e1dc0eabb7b86c8c41dae556ff7735bdf0565429",
- "notes": "Last call. In the evening Claude picks up to 3 lots with proof of what they sell for, and the app alerts you a few minutes before each one closes. If you switch on I'm only watching, they are practice only, so don't bid."
+ "sha256": "b8fdbefe6d9b1147fa3199bebfe4cb5bd8365cc77bbf7ce6f83bba8c54cd0a67",
+ "notes": "Pallets first. In the evening Claude picks up to 3 pallets in order, best first. The most to bid is what the things you can see in the photos should pay for, so unopened boxes never raise it. Buy one at a time."
 }
